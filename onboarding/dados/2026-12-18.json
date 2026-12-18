@@ -1,7 +1,7 @@
 {
  "data": "2026-12-18",
- "atualizado": "18/12/2026 às 12:46",
- "nota": "Churn indisponível nesta atualização: as linhas estavam ocultas por um filtro na planilha.",
+ "atualizado": "18/12/2026 às 12:57",
+ "nota": "",
  "empresas": [
   {
    "empresa": "TLP SERVICOS",
@@ -28,6 +28,12 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "BTL BRASIL",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "Drivetech Solucoes Tecnologicas",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
@@ -38,6 +44,30 @@
    "produto": "Expense",
    "status": "Pendente Migração Stuo",
    "funil": "Feature"
+  },
+  {
+   "empresa": "OMNIBEES SOLUCOES EM TECNOLOGIA E MARKETING HOTELEIRO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "ZIEHL-ABEGG DO BRASIL",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "OMNILINK (Zatix)",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CARL ZEISS VISION BRASIL INDUSTRIA OPTICA LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "FUNDACAO UNIMED",
@@ -58,10 +88,52 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "ANDORA CONSTRUCOES LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DEXCO S.A",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FUNDACAO DE APOIO A PESQUISA AGROPEC.DE MATO GROSSO",
+   "produto": "Expense;Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PRO NOVA DISTRIBUIDORA E COMERCIO DE COSMETICOS LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "RT MASTER CONSULTORIA EMPRESARIAL LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "TK ELEVADORES BRASIL LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "FISCHER BRASIL INDUSTRIA E COMERCIO LTDA",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "AZEVEDO & TRAVASSOS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "ACCIONA CONSTRUCCION S.A",
@@ -86,6 +158,18 @@
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "MGITECH COMERCIO, IMPORTACAO E EXPORTACAO LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CARDIOVENT COMERCIO E SERVICOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "SOLIDA NUTRIÇÃO | CASA DE FARINHA LTDA",
@@ -124,10 +208,46 @@
    "funil": "2.0 Treinamento"
   },
   {
+   "empresa": "BIONEXO S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "EPR LITORAL PIONEIRO S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "CBC - SÃO PAULO - CBC BRASIL COMERCIO E DISTRIBUICAO LTDA",
    "produto": "Stuo Plus",
    "status": "Cliente Novo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "LEFOSSE ADVOGADOS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "ALLCARE ADMINISTRADORA DE BENEFICIOS SAO PAULO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "AMOEDO DISTRIBUIDORA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "AVL SOUTH AMERICA LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "CELTEC TECNOLOGIA DE TELECOMUNICACOES E COMERCIO LTDA",
@@ -136,16 +256,130 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "B & F DIAS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "COMPANHIA BRASILEIRA DE CARTUCHOS",
    "produto": "Stuo Plus",
    "status": "Cliente Novo",
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "CONCESSIONARIA LINHA UNIVERSIDADE S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CONCIERGE SANUS S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FEDERACAO PAULISTA DE FUTEBOL",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CREATIVE EVENTS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "HOLDING TERRANOVA S/A",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "ADD SOLUCOES EM MEIOS DE PAGAMENTO (EXPENSE) - JAZZ TECNOLOGIA E SOLUCOES EM MEIOS DE PAGAMENTO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LAB CULTURAL LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CRJ ESQUADRIAS DE ALUMINIO",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DIGITAL REPUBLIC",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "GRUPO NORTE A S DIGITAL DE COMUNICACAO",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DINX",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LINDT & SPRUNGLI (BRAZIL) COMERCIO DE ALIMENTOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DOMMA INCORPORACOES",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LYNKZ DISTRIBUIDORA S.A (TERRAZOO)",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FUNERARIA VALE MEMORIAL LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PHISALIA DISTRIBUIDORA LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PLANOVA PLANEJAMENTO E CONSTRUCOES S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "ECU WORLDWIDE LOGISTICS DO BRASIL LTDA",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SALES SERVICOS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "EMPRESA DE NAVEGACAO ELCANO S/A",
@@ -160,10 +394,34 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "ESTAQ-SONDAGENS E FUNDACOES",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FRANCAL FEIRAS E EMPREENDIMENTOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "GERRESHEIMER PLASTICOS SAO PAULO LTDA",
    "produto": "Stuo Plus",
    "status": "Cliente Novo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SENSE ELETRONICA LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "HEXUS FOODS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "HIDRELETRICA TELES PIRES",
@@ -172,10 +430,94 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "CONDUCTIX WAMPFLER",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "HIDRODEMA MATERIAIS HIDRAULICOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "GUIA DE MOTEIS COMUNICACAO LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CONSORCIO MAGALU",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "J2A ENGENHARIA E SERVICOS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "L N F LATINO AMERICANA CONSULTORIA, ASSESSORIA E IMPORTACAO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "HOSPICATH COMERCIO DE MATERIAL HOSPITALAR LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LIGHT SERVICOS DE ELETRICIDADE S A",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LIMPARE EXCELENCIA EM LIMPEZA LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "LUAZUL",
    "produto": "Stuo Plus",
    "status": "Cliente Novo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BIOSOLVIT SOLUCOES EM BIOTECNOLOGIA S/A",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CARAJAS CONSTRUCOES",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CHT BRASIL QUIMICA LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LUTECH CIENTIFICA INDUSTRIA E COMERCIO",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "MACAL AGRO SOLUCOES",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "MDK FRANCHISING LTDA",
@@ -190,10 +532,70 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "GUINDASTES CENTRO OESTE LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "HM ENGENHARIA E CONSTRUCOES",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LIFEMED INDUSTRIAL DE EQUIPAMENTOS E ARTIGOS MEDICOS E HOSPITALARES S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "MASTERZOO INDUSTRIA E COMERCIO DE RACOES LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "N002 PARTICIPACOES S.A",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "TLP CP SERVICOS LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "NIHON KOHDEN BRASIL IMPORTACAO, EXPORTACAO E COMERCIO DE EQUIPAMENTOS MEDICOS LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "YESSINERGY DO BRASIL AGROINDUSTRIAL LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "WCS",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "NUNO FRACHT",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ISDIN (Integração Ticket)",
+   "produto": "Expense;Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "NUTROPICA COMERCIO E DISTRIBUICAO DE PRODUTOS PARA ANIMAIS LTDA",
@@ -208,10 +610,112 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "UNISYS",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FIBRASIL INFRAESTRUTURA E FIBRA OTICA S.A.",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "PETROBAHIA",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "PREVIDENT ASSISTENCIA ODONTOLOGICA S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "YRUAMA RIO TRANSPORTES",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "BRASIL DENTAL SERVICOS COMPARTILHADOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "INSTITUTO DE EDUCACAO, PREVENCAO EM SAUDE - IPRESB",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PROGOODS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "BENFIX CORRETORA DE SEGUROS E ADMINISTRADORA DE BENEFICIOS LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "TECK PRINTS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DURAMAX TINTAS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PRONIL - HOSPITAL DE CLINICAS ANTONIO PAULINO",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "REDE MAIS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "PRELUZ ELETRICIDADE E SERVICOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "SOUSAM IMPORTACAO E EXPORTACAO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "KORIN AGRICULTURA E MEIO AMBIENTE LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "NUNC TERRAPLENAGEM",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LUMBRO TERRAPLENAGEM",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "KUEHNE+NAGEL SERVICOS LOGISTICOS LTDA.",
@@ -220,10 +724,28 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "BILHETERIA DIGITAL",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "FUCHS LUBRIFICANTES DO BRASIL LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "PAULUS - PIA SOCIEDADE DE SAO PAULO",
    "produto": "Expense",
    "status": "Pendente Migração Stuo",
    "funil": "1.0 Kickoff do Projeto"
+  },
+  {
+   "empresa": "RENNER HERRMANN SA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "CERVEJARIA PETROPOLIS S/A - EM RECUPERACAO JUDICIAL",
@@ -232,10 +754,46 @@
    "funil": "Feature"
   },
   {
+   "empresa": "SHIMADZU",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "REVO",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "AMBAR S.A",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "RODENSTOCK",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "CAEDU",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SANTA FE AUTO PECAS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "VIDARA DO BRASIL",
@@ -256,6 +814,18 @@
    "funil": "1.1 Envio das planilhas de dados"
   },
   {
+   "empresa": "IMDEPA ROLAMENTOS IMPORTACAO E COMERCIO LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "DYNAMIC AIR LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "MARJAN INDUSTRIA E COMERCIO LTDA",
    "produto": "Expense",
    "status": "Pendente Migração Stuo",
@@ -266,6 +836,24 @@
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SUPPLY B2B LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LOCAR GUINDASTES",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "SEA GROUP PARTICIPACOES E EMPREENDIMENTOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "SER SERVICOS DE INFORMACAO LTDA",
@@ -292,10 +880,28 @@
    "funil": "4.0 Go Live Cliente"
   },
   {
+   "empresa": "GRUPO SECO DELIVERY EXPRESS",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "TAO EMPREENDIMENTOS IMOBILIARIOS S.A.",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "TAURUS ARMAS S.A.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "SCANIA BANCO",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "ARCOS DOURADOS COMERCIO DE ALIMENTO - MCDONALDS",
@@ -304,16 +910,46 @@
    "funil": "Feature"
   },
   {
+   "empresa": "THG TECHNOLOGY & SERVICES LTDA | RM TECNOLOGY & SERVICES LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "MANSERV INVESTIMENTOS E PARTICIPACOES S/A",
    "produto": "Expense",
    "status": "Pendente Migração Stuo",
    "funil": "Feature"
   },
   {
+   "empresa": "TELSIGN CONSULTORIA EM MARKETING LTDA",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "LIBERCON",
+   "produto": "Expense",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
+   "empresa": "UNIQLASER HOLDING E PARTICIPACOES LTDA",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
+  },
+  {
    "empresa": "WIND LOG",
    "produto": "Stuo Plus",
    "status": "Migrados Stuo",
    "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ARISTA DIGITAL LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Churn",
+   "funil": "Churn"
   },
   {
    "empresa": "PATRYS INVESTIMENTOS IMOBILIARIOS LTDA",
