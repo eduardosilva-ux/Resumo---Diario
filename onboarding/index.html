@@ -41,8 +41,8 @@ th button{border:0;padding:0;background:none;color:inherit;font-size:13px}.g{dis
 const D=JSON.parse(document.getElementById('dados').textContent),R=D.empresas,$=i=>document.getElementById(i);
 const OS=['Migrados Stuo','Pendente Migração Stuo','Cliente Novo'];
 const uniq=a=>[...new Set(a)];
-const prods=r=>{const p=(r.produto||'Sem produto').split(';').map(x=>x.trim()).filter(x=>x&&x!='Stuo One');return p};
-const PR=uniq(R.flatMap(prods)).sort();const ST=uniq([...OS.filter(s=>R.some(r=>r.status==s)),...R.map(r=>r.status).filter(s=>s!='Churn')]);
+const prods=r=>{return uniq((r.produto||'Sem produto').split(';').map(x=>x.trim()).filter(x=>x&&x!='Stuo One')).sort().join(' + ')};
+const PR=uniq(R.map(prods)).sort((x,y)=>x.includes(' + ')-y.includes(' + ')||x.localeCompare(y,'pt-BR'));const ST=uniq([...OS.filter(s=>R.some(r=>r.status==s)),...R.map(r=>r.status).filter(s=>s!='Churn')]);
 const temChurn=R.some(r=>r.status=='Churn'),FU=uniq(R.map(r=>r.funil)).sort();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -51,7 +51,7 @@ op($('fp'),PR);op($('fs'),temChurn?[...ST,'Churn']:ST);op($('ff'),FU);$('at').te
 if(!temChurn){$('ch').disabled=true}
 let so='empresa',di=1;const cols=[['empresa','Empresa'],['produto','Produto'],['status','Status'],['funil','Funil'],['previsao','Previsão de Virada']];
 const iso=d=>d?d.split('/').reverse().join('-'):'';$('le').innerHTML=R.map(r=>r.empresa).sort((a,b)=>a.localeCompare(b,'pt-BR')).map(x=>`<option value="${esc(x)}">`).join('');
-function base(){const p=$('fp').value,s=$('fs').value,f=$('ff').value,q=norm($('q').value.trim());return R.filter(r=>(!p||prods(r).includes(p))&&(!s||r.status==s)&&(!f||r.funil==f)&&(!q||norm(r.empresa).includes(q)))}
+function base(){const p=$('fp').value,s=$('fs').value,f=$('ff').value,q=norm($('q').value.trim());return R.filter(r=>(!p||prods(r)==p)&&(!s||r.status==s)&&(!f||r.funil==f)&&(!q||norm(r.empresa).includes(q)))}
 const n=(a,f)=>a.filter(f).length;
 function bars(el,a,key,ord){const c=ord.map(x=>[x,n(a,r=>r[key]==x)]).filter(x=>x[1]).sort((x,y)=>y[1]-x[1]),m=Math.max(1,...c.map(x=>x[1]));
 el.innerHTML=c.map(([x,v])=>`<div class="b"><span>${esc(x)}</span><i style="width:${v/m*100}%"></i><b>${v}</b></div>`).join('')+`<div class="b"><b style="text-align:left">Total</b><span></span><b>${a.length}</b></div>`}
@@ -59,22 +59,22 @@ let vis=[];
 const HJ=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'}),dias=d=>Math.round((Date.parse(iso(d))-Date.parse(HJ))/864e5);
 const futura=r=>r.previsao&&['Pendente Migração Stuo','Cliente Novo'].includes(r.status)&&dias(r.previsao)>=0,vencida=r=>r.previsao&&r.status=='Pendente Migração Stuo'&&dias(r.previsao)<0;
 function viradas(a){const l=a.filter(r=>futura(r)||vencida(r)),g=uniq(l.map(r=>r.previsao)).sort((x,y)=>iso(x).localeCompare(iso(y))),sp=n(a,r=>r.status=='Pendente Migração Stuo'&&!r.previsao);
-$('vir').innerHTML='<h2>Previsão de virada</h2>'+(g.map(d=>{const q=dias(d),e=l.filter(r=>r.previsao==d).sort((x,y)=>x.empresa.localeCompare(y.empresa,'pt-BR'));return `<div class="vd ${q<0?'x':''}"><div><b>${d}</b><small>${q<0?'Vencida há '+-q+(q==-1?' dia':' dias'):q==0?'Hoje':'Em '+q+(q==1?' dia':' dias')} · ${e.length} ${e.length==1?'empresa':'empresas'}</small></div><ul>${e.map(r=>`<li>${esc(r.empresa)}<span>${esc(r.status)} · ${esc(r.produto.split(';').join(' + '))}</span></li>`).join('')}</ul></div>`}).join('')||'<p>Nenhuma virada prevista com esses filtros.</p>')+(sp?`<p>${sp} ${sp==1?'empresa pendente':'empresas pendentes'} de migração sem data na aba Previsão.</p>`:'')}
+$('vir').innerHTML='<h2>Previsão de virada</h2>'+(g.map(d=>{const q=dias(d),e=l.filter(r=>r.previsao==d).sort((x,y)=>x.empresa.localeCompare(y.empresa,'pt-BR'));return `<div class="vd ${q<0?'x':''}"><div><b>${d}</b><small>${q<0?'Vencida há '+-q+(q==-1?' dia':' dias'):q==0?'Hoje':'Em '+q+(q==1?' dia':' dias')} · ${e.length} ${e.length==1?'empresa':'empresas'}</small></div><ul>${e.map(r=>`<li>${esc(r.empresa)}<span>${esc(r.status)} · ${esc(prods(r))}</span></li>`).join('')}</ul></div>`}).join('')||'<p>Nenhuma virada prevista com esses filtros.</p>')+(sp?`<p>${sp} ${sp==1?'empresa pendente':'empresas pendentes'} de migração sem data na aba Previsão.</p>`:'')}
 function draw(){const b=base(),at=b.filter(r=>r.status!='Churn'),inc=$('ch').checked||$('fs').value=='Churn';vis=inc?b:at;
 const K=[['Migrados Stuo',n(at,r=>r.status=='Migrados Stuo')],['Pendentes de Migração',n(at,r=>r.status=='Pendente Migração Stuo')],['Total de Go-Live',n(at,r=>r.funil=='4.0 Go Live Cliente')],['Clientes Novos',n(at,r=>r.status=='Cliente Novo')],['Total da carteira ativa',at.length],['Churn (fora da carteira ativa)',temChurn?b.length-at.length:'n/d']];
 $('k').innerHTML=K.map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
 const row=(l,a,t)=>{const z=a.filter(r=>r.status!='Churn');return `<tr class="${t?'t':''}"><td>${l}</td>${ST.map(s=>`<td class="n">${n(a,r=>r.status==s)}</td>`).join('')}<td class="n"><b>${z.length}</b></td>${temChurn?`<td class="n">${a.length-z.length}</td><td class="n">${a.length}</td>`:''}</tr>`};
 viradas(at);const pp=$('fp').value?[$('fp').value]:PR;
-$('ps').innerHTML=`<thead><tr><th>Produto</th>${ST.map(s=>`<th class="n">${esc(s)}</th>`).join('')}<th class="n">Total ativo</th>${temChurn?'<th class="n">Churn</th><th class="n">Total com Churn</th>':''}</tr></thead><tbody>${pp.map(p=>row(p,b.filter(r=>prods(r).includes(p)))).join('')}${row('Total de empresas distintas',b,1)}</tbody>`;
-$('nps').textContent='Uma empresa com mais de um produto conta em cada um deles, mas só uma vez no total. '+(D.nota||'');
+$('ps').innerHTML=`<thead><tr><th>Produto</th>${ST.map(s=>`<th class="n">${esc(s)}</th>`).join('')}<th class="n">Total ativo</th>${temChurn?'<th class="n">Churn</th><th class="n">Total com Churn</th>':''}</tr></thead><tbody>${pp.map(p=>row(p,b.filter(r=>prods(r)==p))).join('')}${row('Total de empresas distintas',b,1)}</tbody>`;
+$('nps').textContent='Empresa que roda em dois ou mais produtos aparece em linha própria (por exemplo, Stuo Plus + Wappa) e não soma nos produtos individuais. '+(D.nota||'');
 bars($('cs'),vis,'status',[...ST,'Churn']);bars($('cf'),vis,'funil',FU);
 vis=[...vis].sort((x,y)=>so=='previsao'?(!x.previsao-!y.previsao||di*iso(x.previsao).localeCompare(iso(y.previsao))||x.empresa.localeCompare(y.empresa,'pt-BR')):di*x[so].localeCompare(y[so],'pt-BR',{sensitivity:'base'})||x.empresa.localeCompare(y.empresa,'pt-BR'));
 $('ct').textContent=vis.length;$('hd').innerHTML=cols.map(([c,l])=>`<th aria-sort="${so==c?(di>0?'ascending':'descending'):'none'}"><button type="button" data-c="${c}">${l}${so==c?(di>0?' ▲':' ▼'):''}</button></th>`).join('');
-$('ls').innerHTML=vis.map(r=>`<tr><td>${esc(r.empresa)}</td><td>${esc(r.produto.split(';').join(' + '))}</td><td><span class="p ${r.status=='Churn'?'C':r.status[0]=='C'?'N':r.status[0]}">${esc(r.status)}</span></td><td>${esc(r.funil)}</td><td style="white-space:nowrap">${futura(r)?`<span class="pv">${esc(r.previsao)}</span>`:esc(r.previsao||'Sem previsão')}</td></tr>`).join('')||'<tr><td colspan="5">Nenhuma empresa com esses filtros.</td></tr>'}
+$('ls').innerHTML=vis.map(r=>`<tr><td>${esc(r.empresa)}</td><td>${esc(prods(r))}</td><td><span class="p ${r.status=='Churn'?'C':r.status[0]=='C'?'N':r.status[0]}">${esc(r.status)}</span></td><td>${esc(r.funil)}</td><td style="white-space:nowrap">${futura(r)?`<span class="pv">${esc(r.previsao)}</span>`:esc(r.previsao||'Sem previsão')}</td></tr>`).join('')||'<tr><td colspan="5">Nenhuma empresa com esses filtros.</td></tr>'}
 ['fp','fs','ff','ch'].forEach(i=>$(i).onchange=draw);$('q').oninput=draw;
 $('hd').onclick=e=>{const c=e.target.dataset.c;if(c){di=so==c?-di:1;so=c;draw();$('hd').querySelector(`[data-c=${c}]`).focus()}};
 $('lp').onclick=()=>{['fp','fs','ff','q'].forEach(i=>$(i).value='');$('ch').checked=false;draw()};
-$('csv').onclick=()=>{const t='\ufeff'+[cols.map(c=>c[1]),...vis.map(r=>cols.map(c=>r[c[0]]))].map(l=>l.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(';')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='onboarding_'+D.data+'.csv';a.click()};
+$('csv').onclick=()=>{const t='\ufeff'+[cols.map(c=>c[1]),...vis.map(r=>cols.map(c=>c[0]=='produto'?prods(r):r[c[0]]))].map(l=>l.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(';')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='onboarding_'+D.data+'.csv';a.click()};
 draw();
 </script><script>
 (()=>{const b=[...document.querySelectorAll('#abas button')];
