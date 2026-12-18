@@ -1,0 +1,349 @@
+{
+ "data": "2026-12-18",
+ "atualizado": "18/12/2026 às 12:46",
+ "nota": "Churn indisponível nesta atualização: as linhas estavam ocultas por um filtro na planilha.",
+ "empresas": [
+  {
+   "empresa": "TLP SERVICOS",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "2.0 Treinamento"
+  },
+  {
+   "empresa": "GEMU",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "3.0 Acompanhamento Pós-Implantação"
+  },
+  {
+   "empresa": "API AMERICA LATINA | AUTOMATED PRECISION METROLOGIA APLICADA LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BENASSI SAO PAULO - IMPORTACAO E EXPORTACAO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "Drivetech Solucoes Tecnologicas",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ESTRELLA DE GALICIA IMPORTACAO E COMERCIALIZACAO DE BEBIDAS E ALIMENTOS LTDA",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "Feature"
+  },
+  {
+   "empresa": "FUNDACAO UNIMED",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "1.3 Implantação Plataforma"
+  },
+  {
+   "empresa": "CCL LABEL",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SANTHER FABRICA DE PAPEL SANTA THEREZINHA S/A",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "FISCHER BRASIL INDUSTRIA E COMERCIO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ACCIONA CONSTRUCCION S.A",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "3.0 Acompanhamento Pós-Implantação"
+  },
+  {
+   "empresa": "AFFIX BENEFICIOS",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ALLINK TRANSPORTES INTERNACIONAIS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BALLUFF CONTROLES ELETRICOS LIMITADA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SOLIDA NUTRIÇÃO | CASA DE FARINHA LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BANCO ARBI S/A",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "HOSHIZAKI MACOM LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BRASILGRAFICA S/A INDUSTRIA E COMERCIO",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "BANCO SOFISA S.A.",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "CARE PLUS MEDICINA ASSISTENCIAL LTDA",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "2.0 Treinamento"
+  },
+  {
+   "empresa": "CBC - SÃO PAULO - CBC BRASIL COMERCIO E DISTRIBUICAO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "CELTEC TECNOLOGIA DE TELECOMUNICACOES E COMERCIO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "COMPANHIA BRASILEIRA DE CARTUCHOS",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ECU WORLDWIDE LOGISTICS DO BRASIL LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "EMPRESA DE NAVEGACAO ELCANO S/A",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "Finder Componentes Ltda",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "GERRESHEIMER PLASTICOS SAO PAULO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "HIDRELETRICA TELES PIRES",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "LUAZUL",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "MDK FRANCHISING LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "MORAIS DE CASTRO COMERCIO E IMPORTACAO DE PRODUTOS QUIMICOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "NUNO FRACHT",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "NUTROPICA COMERCIO E DISTRIBUICAO DE PRODUTOS PARA ANIMAIS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "OGGI COMERCIO DE ALIMENTOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "PETROBAHIA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "KUEHNE+NAGEL SERVICOS LOGISTICOS LTDA.",
+   "produto": "Wappa;Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "PAULUS - PIA SOCIEDADE DE SAO PAULO",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "1.0 Kickoff do Projeto"
+  },
+  {
+   "empresa": "CERVEJARIA PETROPOLIS S/A - EM RECUPERACAO JUDICIAL",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "Feature"
+  },
+  {
+   "empresa": "CAEDU",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "VIDARA DO BRASIL",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "1.3 Implantação Plataforma"
+  },
+  {
+   "empresa": "NEWCON SERVICOS TECNICOS",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "1.3 Implantação Plataforma"
+  },
+  {
+   "empresa": "TMD FRICTION",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "1.1 Envio das planilhas de dados"
+  },
+  {
+   "empresa": "MARJAN INDUSTRIA E COMERCIO LTDA",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "Feature"
+  },
+  {
+   "empresa": "PUIG BRASIL COMERCIALIZADORA DE PERFUMES LTDA.",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SER SERVICOS DE INFORMACAO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SKYLACK TINTAS E VERNIZES LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SOMA NUTRICAO ANIMAL INDUSTRIA E COMERCIO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "STERILEX CIENTIFICA LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "TAO EMPREENDIMENTOS IMOBILIARIOS S.A.",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "ARCOS DOURADOS COMERCIO DE ALIMENTO - MCDONALDS",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "Feature"
+  },
+  {
+   "empresa": "MANSERV INVESTIMENTOS E PARTICIPACOES S/A",
+   "produto": "Expense",
+   "status": "Pendente Migração Stuo",
+   "funil": "Feature"
+  },
+  {
+   "empresa": "WIND LOG",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "PATRYS INVESTIMENTOS IMOBILIARIOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "SIGNO PROPERTIES INVESTIMENTOS IMOBILIARIOS LTDA",
+   "produto": "Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "TELXIUS CABLE BRASIL LTDA",
+   "produto": "Wappa;Stuo Plus",
+   "status": "Migrados Stuo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "TECNOVITA COMERCIO E REPRESENTACOES LTDA",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "4.0 Go Live Cliente"
+  },
+  {
+   "empresa": "TRUCKVAN INDUSTRIA E COMERCIO LTDA",
+   "produto": "Stuo Plus",
+   "status": "Cliente Novo",
+   "funil": "2.0 Treinamento"
+  }
+ ]
+}
