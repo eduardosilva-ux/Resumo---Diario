@@ -1,0 +1,2704 @@
+{
+ "fonte": "Wappa - Resumo de Operações Diário (dashboard.pdf), e-mail de 29/12/2026 07:05",
+ "data_base": "2026-12-28",
+ "datas": [
+  {
+   "data": "2026-12-28",
+   "rotulo": "December 28 (Seg), 2026"
+  },
+  {
+   "data": "2026-12-27",
+   "rotulo": "December 27 (Dom), 2026"
+  },
+  {
+   "data": "2026-12-21",
+   "rotulo": "December 21 (Seg), 2026"
+  },
+  {
+   "data": "2026-11-28",
+   "rotulo": "November 28 (Sáb), 2026"
+  },
+  {
+   "data": "2025-12-28",
+   "rotulo": "December 28 (Dom), 2025"
+  }
+ ],
+ "observacoes": "Valores na ordem de 'datas'. null = célula vazia no PDF. Variação em % como no PDF. Valores negativos são estornos informados no PDF.",
+ "operacoes_das_empresas": [
+  {
+   "empresa": "ROCHE (PESQUISA CLINICA) (WAPPA)",
+   "Volume": [
+    64448.38,
+    null,
+    59451.54,
+    689.07,
+    1047.13
+   ],
+   "Variação": [
+    0.0,
+    null,
+    8.4,
+    9252.95,
+    6054.76
+   ],
+   "Count of Idtr..": [
+    46,
+    null,
+    41,
+    1,
+    3
+   ]
+  },
+  {
+   "empresa": "TECH",
+   "Volume": [
+    40103.68,
+    5014.35,
+    34443.92,
+    35912.14,
+    3772.05
+   ],
+   "Variação": [
+    0.0,
+    699.78,
+    16.43,
+    11.67,
+    963.18
+   ],
+   "Count of Idtr..": [
+    194,
+    30,
+    131,
+    154,
+    19
+   ]
+  },
+  {
+   "empresa": "KUEHNE NAGEL (EXPENSE)",
+   "Volume": [
+    8196.96,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    81,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "BANCO ITAU UNIBANCO (VOLL)",
+   "Volume": [
+    6986.0,
+    null,
+    6810.32,
+    301.09,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    2.58,
+    2220.24,
+    null
+   ],
+   "Count of Idtr..": [
+    33,
+    null,
+    35,
+    3,
+    null
+   ]
+  },
+  {
+   "empresa": "BOEHRINGER INGELHEIM DO BRASIL( Expense)",
+   "Volume": [
+    4341.5,
+    null,
+    303.5,
+    323.5,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    1330.48,
+    1242.04,
+    null
+   ],
+   "Count of Idtr..": [
+    18,
+    null,
+    2,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "SBEM NACIONAL (EXPENSE)",
+   "Volume": [
+    3051.0,
+    490.5,
+    4528.0,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    522.02,
+    -32.62,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    8,
+    2,
+    12,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "PERIODICAL TIME",
+   "Volume": [
+    2434.38,
+    698.22,
+    1604.62,
+    null,
+    1255.65
+   ],
+   "Variação": [
+    0.0,
+    248.66,
+    51.71,
+    null,
+    93.87
+   ],
+   "Count of Idtr..": [
+    15,
+    5,
+    10,
+    null,
+    7
+   ]
+  },
+  {
+   "empresa": "LABI EXAMES LTDA",
+   "Volume": [
+    2021.75,
+    null,
+    9688.0,
+    null,
+    1408.15
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -79.13,
+    null,
+    43.57
+   ],
+   "Count of Idtr..": [
+    8,
+    null,
+    13,
+    null,
+    6
+   ]
+  },
+  {
+   "empresa": "E-vai",
+   "Volume": [
+    1586.67,
+    null,
+    1916.99,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -17.23,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    33,
+    null,
+    30,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "BOSCH (expense)",
+   "Volume": [
+    1455.25,
+    1117.0,
+    1058.5,
+    4191.5,
+    9923.75
+   ],
+   "Variação": [
+    0.0,
+    30.28,
+    37.48,
+    -65.28,
+    -85.34
+   ],
+   "Count of Idtr..": [
+    3,
+    4,
+    2,
+    2,
+    17
+   ]
+  },
+  {
+   "empresa": "NOVA TRANS PORTADORA DO SUDES..",
+   "Volume": [
+    1443.8,
+    156.25,
+    2163.55,
+    1058.51,
+    1382.15
+   ],
+   "Variação": [
+    0.0,
+    824.03,
+    -33.27,
+    36.4,
+    4.46
+   ],
+   "Count of Idtr..": [
+    6,
+    1,
+    9,
+    5,
+    9
+   ]
+  },
+  {
+   "empresa": "Pfizer Brasil Ltda - Itapevi (EXPENSE)",
+   "Volume": [
+    1214.05,
+    null,
+    580.1,
+    755.35,
+    371.25
+   ],
+   "Variação": [
+    0.0,
+    null,
+    109.28,
+    60.73,
+    227.02
+   ],
+   "Count of Idtr..": [
+    4,
+    null,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "empresa": "NEOENERGIA. (EXPENSE)",
+   "Volume": [
+    1204.6,
+    279.25,
+    869.11,
+    698.6,
+    1093.35
+   ],
+   "Variação": [
+    0.0,
+    331.37,
+    38.6,
+    72.43,
+    10.18
+   ],
+   "Count of Idtr..": [
+    4,
+    1,
+    4,
+    2,
+    4
+   ]
+  },
+  {
+   "empresa": "UNIPAR CARBOCLORO S.A.voll",
+   "Volume": [
+    1172.7,
+    null,
+    450.25,
+    1010.05,
+    1038.75
+   ],
+   "Variação": [
+    0.0,
+    null,
+    160.46,
+    16.1,
+    12.9
+   ],
+   "Count of Idtr..": [
+    7,
+    null,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "empresa": "HSJ (EXPENSE)",
+   "Volume": [
+    619.63,
+    null,
+    1450.61,
+    678.12,
+    445.5
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -57.28,
+    -8.63,
+    39.09
+   ],
+   "Count of Idtr..": [
+    6,
+    null,
+    12,
+    5,
+    2
+   ]
+  },
+  {
+   "empresa": "COCA COLA JURUBATUBA. (EXPENSE)",
+   "Volume": [
+    607.25,
+    86.75,
+    1209.0,
+    347.0,
+    85.75
+   ],
+   "Variação": [
+    0.0,
+    600.0,
+    -49.77,
+    75.0,
+    608.16
+   ],
+   "Count of Idtr..": [
+    7,
+    1,
+    8,
+    4,
+    1
+   ]
+  },
+  {
+   "empresa": "GRUPO BRASANITAS.",
+   "Volume": [
+    563.4,
+    2149.11,
+    1537.41,
+    166.75,
+    1644.25
+   ],
+   "Variação": [
+    0.0,
+    -73.78,
+    -63.35,
+    237.87,
+    -65.74
+   ],
+   "Count of Idtr..": [
+    4,
+    13,
+    10,
+    1,
+    9
+   ]
+  },
+  {
+   "empresa": "CEG - Naturgy (MOBI CITY)",
+   "Volume": [
+    512.4,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    2,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "MSC MEDITER RANEAN SSZ.. . (ex..",
+   "Volume": [
+    501.85,
+    41.85,
+    60.85,
+    75.9,
+    null
+   ],
+   "Variação": [
+    0.0,
+    1099.16,
+    724.73,
+    561.2,
+    null
+   ],
+   "Count of Idtr..": [
+    7,
+    1,
+    1,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "ROJO ENTRET ENIMENTO(E XPENSE)",
+   "Volume": [
+    408.35,
+    405.2,
+    619.0,
+    384.1,
+    null
+   ],
+   "Variação": [
+    0.0,
+    0.78,
+    -34.03,
+    6.31,
+    null
+   ],
+   "Count of Idtr..": [
+    2,
+    2,
+    3,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "STATOIL BRASIL OLEO E GAS",
+   "Volume": [
+    361.81,
+    null,
+    593.02,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -38.99,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    4,
+    null,
+    4,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "KINOPLEX. (Expense)",
+   "Volume": [
+    299.82,
+    null,
+    216.08,
+    null,
+    743.5
+   ],
+   "Variação": [
+    0.0,
+    null,
+    38.75,
+    null,
+    -59.67
+   ],
+   "Count of Idtr..": [
+    2,
+    null,
+    1,
+    null,
+    6
+   ]
+  },
+  {
+   "empresa": "PUC-RIO.",
+   "Volume": [
+    294.6,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    2,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "TUPY",
+   "Volume": [
+    267.16,
+    4092.68,
+    null,
+    null,
+    4140.6
+   ],
+   "Variação": [
+    0.0,
+    -93.47,
+    null,
+    null,
+    -93.55
+   ],
+   "Count of Idtr..": [
+    2,
+    6,
+    null,
+    null,
+    26
+   ]
+  },
+  {
+   "empresa": "QUEPAR.",
+   "Volume": [
+    242.14,
+    null,
+    141.57,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    71.04,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    2,
+    null,
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "RADIO E TELEVISAO RECORD S.A..( expense)..",
+   "Volume": [
+    146.75,
+    null,
+    null,
+    334.38,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    -56.11,
+    null
+   ],
+   "Count of Idtr..": [
+    1,
+    null,
+    null,
+    3,
+    null
+   ]
+  },
+  {
+   "empresa": "CNC (expense)",
+   "Volume": [
+    130.53,
+    null,
+    313.55,
+    545.63,
+    395.0
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -58.37,
+    -76.08,
+    -66.95
+   ],
+   "Count of Idtr..": [
+    1,
+    null,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "empresa": "FAPES (expense)",
+   "Volume": [
+    110.45,
+    null,
+    754.65,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -85.36,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    1,
+    null,
+    3,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "DIEBOLD PIE (EXPENSE)",
+   "Volume": [
+    109.75,
+    null,
+    48.75,
+    102.75,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    125.13,
+    6.81,
+    null
+   ],
+   "Count of Idtr..": [
+    1,
+    null,
+    1,
+    1,
+    null
+   ]
+  },
+  {
+   "empresa": "VESTE SA ESTILO",
+   "Volume": [
+    71.75,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    1,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "PROJETO FIELD SUPPORT (Expense)",
+   "Volume": [
+    46.37,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    2,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "CLARO S/A (VOLL)",
+   "Volume": [
+    null,
+    null,
+    null,
+    121.75,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    1,
+    null
+   ]
+  },
+  {
+   "empresa": "DROGARIA ROSARIO.",
+   "Volume": [
+    null,
+    26.75,
+    26.75,
+    26.75,
+    156.98
+   ],
+   "Variação": [
+    null,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    1,
+    1,
+    1,
+    3
+   ]
+  },
+  {
+   "empresa": "EDITORA SANAR (MOBI-CITY)",
+   "Volume": [
+    null,
+    null,
+    111.9,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "EMBRACO.",
+   "Volume": [
+    null,
+    null,
+    3311.0,
+    null,
+    1811.0
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    4,
+    null,
+    4
+   ]
+  },
+  {
+   "empresa": "ESPORTE CLUBE PINHEIROS",
+   "Volume": [
+    null,
+    null,
+    128.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    2,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "IDEMIA DO BRASIL",
+   "Volume": [
+    null,
+    null,
+    2225.1,
+    83.5,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    17,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "INOVADORA 2A - WAPPA..",
+   "Volume": [
+    null,
+    null,
+    21.75,
+    null,
+    153.75
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    3,
+    null,
+    1
+   ]
+  },
+  {
+   "empresa": "ITALTEL (EXPENSE)",
+   "Volume": [
+    null,
+    null,
+    791.5,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "JDE COFFEE",
+   "Volume": [
+    null,
+    null,
+    812.5,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    2,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "NOVARTIS - TERCEIROS.",
+   "Volume": [
+    null,
+    null,
+    25.45,
+    -52.26,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "NOVARTIS GUIDO CALOI/ Sto Amaro .",
+   "Volume": [
+    null,
+    67.0,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    -100.0,
+    null,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    1,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "PFIZER..(INO..",
+   "Volume": [
+    null,
+    null,
+    162.3,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "Puig Brasil (STUO)",
+   "Volume": [
+    null,
+    null,
+    296.42,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "QUALITEC BRASIL",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    195.6
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    null,
+    2
+   ]
+  },
+  {
+   "empresa": "RENOVA ENERGIA (eXPENSE)",
+   "Volume": [
+    null,
+    null,
+    null,
+    219.28,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    1,
+    null
+   ]
+  },
+  {
+   "empresa": "SAMSUNG..",
+   "Volume": [
+    null,
+    null,
+    134.7,
+    308.18,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    1,
+    2,
+    null
+   ]
+  },
+  {
+   "empresa": "SC CAPROCK SERVIÇOS DE COMUNICAÇ..",
+   "Volume": [
+    null,
+    null,
+    629.6,
+    700.33,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    2,
+    3,
+    null
+   ]
+  },
+  {
+   "empresa": "SESI - DEPART AMENTO REGI ONAL..",
+   "Volume": [
+    null,
+    null,
+    null,
+    138.07,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    3,
+    null
+   ]
+  },
+  {
+   "empresa": "SPID",
+   "Volume": [
+    null,
+    null,
+    null,
+    564.31,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    8,
+    null
+   ]
+  },
+  {
+   "empresa": "TECHNIPFM..",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    14124.41
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    null,
+    61
+   ]
+  },
+  {
+   "empresa": "TELXIUS CABLE BRASIL LTDA. (Stuo)",
+   "Volume": [
+    null,
+    null,
+    null,
+    179.15,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    1,
+    null
+   ]
+  },
+  {
+   "empresa": "THOMSON REUTERS (EXPENSE)",
+   "Volume": [
+    null,
+    null,
+    158.05,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    2,
+    null,
+    null
+   ]
+  },
+  {
+   "empresa": "UBER",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    23981.77
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ],
+   "Count of Idtr..": [
+    null,
+    null,
+    null,
+    null,
+    541
+   ]
+  }
+ ],
+ "operacoes_das_cidades": [
+  {
+   "cidade": "SAO JOAO DE MERITI",
+   "Volume": [
+    23972.92,
+    2303.45,
+    22681.64,
+    29436.67,
+    12214.45
+   ],
+   "Variação": [
+    0.0,
+    940.74,
+    5.69,
+    -18.56,
+    96.27
+   ]
+  },
+  {
+   "cidade": "OSASCO",
+   "Volume": [
+    20961.5,
+    1607.5,
+    20264.25,
+    4410.0,
+    9923.75
+   ],
+   "Variação": [
+    0.0,
+    1203.98,
+    3.44,
+    375.32,
+    111.23
+   ]
+  },
+  {
+   "cidade": "GOIANIA",
+   "Volume": [
+    17720.88,
+    null,
+    14982.65,
+    null,
+    11.5
+   ],
+   "Variação": [
+    0.0,
+    null,
+    18.28,
+    null,
+    153994.61
+   ]
+  },
+  {
+   "cidade": "RIO DE JANEIRO",
+   "Volume": [
+    14093.98,
+    851.6,
+    12345.49,
+    4720.18,
+    25490.5
+   ],
+   "Variação": [
+    0.0,
+    1555.0,
+    14.16,
+    198.59,
+    -44.71
+   ]
+  },
+  {
+   "cidade": "FORTALEZA",
+   "Volume": [
+    8880.0,
+    null,
+    5093.41,
+    689.07,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    74.34,
+    1188.69,
+    null
+   ]
+  },
+  {
+   "cidade": "Null",
+   "Volume": [
+    8822.59,
+    26.75,
+    16068.66,
+    1845.81,
+    4663.79
+   ],
+   "Variação": [
+    0.0,
+    32881.64,
+    -45.09,
+    377.98,
+    89.17
+   ]
+  },
+  {
+   "cidade": "RIO VERDE",
+   "Volume": [
+    8196.96,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "PORTO ALEGRE",
+   "Volume": [
+    6968.75,
+    null,
+    723.49,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    863.21,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "SAO PAULO",
+   "Volume": [
+    6479.72,
+    1763.63,
+    15211.57,
+    2292.51,
+    2428.92
+   ],
+   "Variação": [
+    0.0,
+    267.41,
+    -57.4,
+    182.65,
+    166.77
+   ]
+  },
+  {
+   "cidade": "CAMPOS DOS GOYTACAZES",
+   "Volume": [
+    4619.85,
+    1856.05,
+    1472.17,
+    2647.95,
+    1708.16
+   ],
+   "Variação": [
+    0.0,
+    148.91,
+    213.81,
+    74.47,
+    170.46
+   ]
+  },
+  {
+   "cidade": "AMERICANA",
+   "Volume": [
+    4038.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "GOIÂNIA",
+   "Volume": [
+    3883.75,
+    null,
+    469.75,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    726.77,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "São Paulo",
+   "Volume": [
+    3186.22,
+    null,
+    3944.93,
+    499.5,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -19.23,
+    537.88,
+    null
+   ]
+  },
+  {
+   "cidade": "BRASILIA",
+   "Volume": [
+    1974.64,
+    null,
+    84.38,
+    517.36,
+    162.0
+   ],
+   "Variação": [
+    0.0,
+    null,
+    2240.18,
+    281.68,
+    1118.91
+   ]
+  },
+  {
+   "cidade": "VITORIA",
+   "Volume": [
+    1133.16,
+    null,
+    930.41,
+    314.59,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    21.79,
+    260.2,
+    null
+   ]
+  },
+  {
+   "cidade": "RIO DAS OSTRAS",
+   "Volume": [
+    977.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "ITAPECERICA DA SERRA",
+   "Volume": [
+    824.92,
+    176.0,
+    499.13,
+    null,
+    196.55
+   ],
+   "Variação": [
+    0.0,
+    368.7,
+    65.27,
+    null,
+    319.7
+   ]
+  },
+  {
+   "cidade": "SALVADOR",
+   "Volume": [
+    736.66,
+    null,
+    4951.94,
+    60.76,
+    800.88
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -85.12,
+    1112.41,
+    -8.02
+   ]
+  },
+  {
+   "cidade": "IPATINGA",
+   "Volume": [
+    691.75,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "BARUERI",
+   "Volume": [
+    667.6,
+    290.25,
+    1155.85,
+    166.75,
+    530.6
+   ],
+   "Variação": [
+    0.0,
+    130.01,
+    -42.24,
+    300.36,
+    25.82
+   ]
+  },
+  {
+   "cidade": "SANTA RITA DO SAPUCAI",
+   "Volume": [
+    607.25,
+    86.75,
+    520.5,
+    347.0,
+    85.75
+   ],
+   "Variação": [
+    0.0,
+    600.0,
+    16.67,
+    75.0,
+    608.16
+   ]
+  },
+  {
+   "cidade": "NITEROI",
+   "Volume": [
+    595.2,
+    271.7,
+    917.3,
+    null,
+    750.2
+   ],
+   "Variação": [
+    0.0,
+    119.07,
+    -35.11,
+    null,
+    -20.66
+   ]
+  },
+  {
+   "cidade": "SUZANO",
+   "Volume": [
+    587.75,
+    null,
+    648.0,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -9.3,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "FLORIANOPOLIS",
+   "Volume": [
+    501.85,
+    41.85,
+    60.85,
+    75.9,
+    null
+   ],
+   "Variação": [
+    0.0,
+    1099.16,
+    724.73,
+    561.2,
+    null
+   ]
+  },
+  {
+   "cidade": "GUARULHOS",
+   "Volume": [
+    364.98,
+    null,
+    1426.99,
+    null,
+    246.25
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -74.42,
+    null,
+    48.22
+   ]
+  },
+  {
+   "cidade": "BELEM",
+   "Volume": [
+    358.86,
+    null,
+    940.87,
+    70.26,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -61.86,
+    410.76,
+    null
+   ]
+  },
+  {
+   "cidade": "RIBEIRAO PIRES",
+   "Volume": [
+    343.5,
+    4092.68,
+    181.75,
+    61.75,
+    543.0
+   ],
+   "Variação": [
+    0.0,
+    -91.61,
+    89.0,
+    456.28,
+    -36.74
+   ]
+  },
+  {
+   "cidade": "SUMARE",
+   "Volume": [
+    303.5,
+    null,
+    303.5,
+    323.5,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    0.0,
+    -6.18,
+    null
+   ]
+  },
+  {
+   "cidade": "CAMPINA GRANDE",
+   "Volume": [
+    276.57,
+    null,
+    85.7,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    222.72,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "JOINVILLE",
+   "Volume": [
+    267.16,
+    null,
+    3311.0,
+    null,
+    5951.6
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -91.93,
+    null,
+    -95.51
+   ]
+  },
+  {
+   "cidade": "DUQUE DE CAXIAS",
+   "Volume": [
+    266.37,
+    167.05,
+    166.05,
+    null,
+    165.97
+   ],
+   "Variação": [
+    0.0,
+    59.46,
+    60.42,
+    null,
+    60.49
+   ]
+  },
+  {
+   "cidade": "VILA VELHA",
+   "Volume": [
+    228.13,
+    null,
+    null,
+    null,
+    73.95
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    208.49
+   ]
+  },
+  {
+   "cidade": "NOVA IGUAÇU",
+   "Volume": [
+    198.07,
+    null,
+    216.08,
+    null,
+    196.53
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -8.33,
+    null,
+    0.78
+   ]
+  },
+  {
+   "cidade": "Serra",
+   "Volume": [
+    181.72,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "MACAPA",
+   "Volume": [
+    172.6,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "BAURU",
+   "Volume": [
+    160.38,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "COTIA",
+   "Volume": [
+    140.17,
+    1022.65,
+    2624.51,
+    83.5,
+    1150.48
+   ],
+   "Variação": [
+    0.0,
+    -86.29,
+    -94.66,
+    67.87,
+    -87.82
+   ]
+  },
+  {
+   "cidade": "RIO GRANDE DA SERRA",
+   "Volume": [
+    139.75,
+    null,
+    126.75,
+    null,
+    120.75
+   ],
+   "Variação": [
+    0.0,
+    null,
+    10.26,
+    null,
+    15.73
+   ]
+  },
+  {
+   "cidade": "ITABUNA",
+   "Volume": [
+    126.17,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "VITORIA DA CONQUISTA",
+   "Volume": [
+    125.95,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "CABO FRIO",
+   "Volume": [
+    112.55,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "TERESINA",
+   "Volume": [
+    111.13,
+    null,
+    61.17,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    81.67,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "MANAUS",
+   "Volume": [
+    109.75,
+    null,
+    48.75,
+    102.75,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    125.13,
+    6.81,
+    null
+   ]
+  },
+  {
+   "cidade": "SANTO ANDRE",
+   "Volume": [
+    103.25,
+    null,
+    26.03,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    296.66,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "Rio de Janeiro",
+   "Volume": [
+    75.36,
+    null,
+    132.75,
+    null,
+    559.88
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -43.23,
+    null,
+    -86.54
+   ]
+  },
+  {
+   "cidade": "MARICA",
+   "Volume": [
+    72.32,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "ALEXANIA",
+   "Volume": [
+    71.75,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "MACAE",
+   "Volume": [
+    51.75,
+    null,
+    95.89,
+    null,
+    304.65
+   ],
+   "Variação": [
+    0.0,
+    null,
+    -46.03,
+    null,
+    -83.01
+   ]
+  },
+  {
+   "cidade": "CARUARU",
+   "Volume": [
+    44.26,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "GOVERNADOR VALADARES",
+   "Volume": [
+    36.75,
+    null,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    0.0,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "ARACAJU",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    83.76
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "Belford Roxo",
+   "Volume": [
+    null,
+    null,
+    418.1,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "BELO HORIZONTE",
+   "Volume": [
+    null,
+    null,
+    754.66,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "CAMPINAS",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    164.75
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "CURITIBA",
+   "Volume": [
+    null,
+    null,
+    80.39,
+    null,
+    71.39
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "DIADEMA",
+   "Volume": [
+    null,
+    null,
+    806.91,
+    106.43,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "Duque de Caxias",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    69.21
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "HORTOLANDIA",
+   "Volume": [
+    null,
+    null,
+    968.9,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "ITAGUAI",
+   "Volume": [
+    null,
+    null,
+    null,
+    618.5,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "ITANHAEM",
+   "Volume": [
+    null,
+    null,
+    907.15,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "JUNDIAI",
+   "Volume": [
+    null,
+    null,
+    812.5,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "LAGOA SANTA",
+   "Volume": [
+    null,
+    null,
+    86.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "LONDRINA",
+   "Volume": [
+    null,
+    67.0,
+    null,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    -100.0,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "Maricá",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    4.16
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "NOVA IGUACU",
+   "Volume": [
+    null,
+    null,
+    null,
+    105.76,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "PAIÇANDU",
+   "Volume": [
+    null,
+    null,
+    216.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "PATY DO ALFERES",
+   "Volume": [
+    null,
+    null,
+    172.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "QUEIMADOS",
+   "Volume": [
+    null,
+    null,
+    281.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "RECIFE",
+   "Volume": [
+    null,
+    null,
+    null,
+    79.43,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "RIO BRANCO",
+   "Volume": [
+    null,
+    null,
+    null,
+    158.05,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "SABARA",
+   "Volume": [
+    null,
+    null,
+    241.75,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "SANTANA DE PARNAIBA",
+   "Volume": [
+    null,
+    null,
+    18.92,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "SANTO AGOSTINHO",
+   "Volume": [
+    null,
+    null,
+    401.82,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "SANTOS",
+   "Volume": [
+    null,
+    null,
+    null,
+    149.95,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "Santos",
+   "Volume": [
+    null,
+    null,
+    null,
+    144.85,
+    184.25
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "SAO BERNARDO DO CAMPO",
+   "Volume": [
+    null,
+    null,
+    120.88,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "SAO GONÇALO",
+   "Volume": [
+    null,
+    null,
+    null,
+    null,
+    376.5
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    null,
+    -100.0
+   ]
+  },
+  {
+   "cidade": "São João de Meriti",
+   "Volume": [
+    null,
+    null,
+    null,
+    52.17,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    null,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "SAO PEDRO DA ALDEIA",
+   "Volume": [
+    null,
+    null,
+    275.1,
+    115.55,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    -100.0,
+    null
+   ]
+  },
+  {
+   "cidade": "SERRA",
+   "Volume": [
+    null,
+    null,
+    493.22,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  },
+  {
+   "cidade": "VARGINHA",
+   "Volume": [
+    null,
+    null,
+    17.11,
+    null,
+    null
+   ],
+   "Variação": [
+    null,
+    null,
+    -100.0,
+    null,
+    null
+   ]
+  }
+ ]
+}
